@@ -2,7 +2,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-  res.send('Cloud Top G Jenkins Demo is live');
+  res.send('Cloud Top G Jenkins Demo is live -- version 2');
 });
 
 app.get('/health', (req, res) => {
